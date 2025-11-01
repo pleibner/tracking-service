@@ -28,7 +28,7 @@ const TrackingEventSchema = new Schema<ITrackingEvent>({
   source: {
     type: String,
     required: true,
-    index: true  // Index for filtering by source
+    index: true
   },
   properties: {
     type: Schema.Types.Mixed,
